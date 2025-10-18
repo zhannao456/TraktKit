@@ -1,0 +1,48 @@
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shows/TraktMostShow.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktMostShow.swiftdeps"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktMostShow.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktMostShow.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktMostShow.swiftconstvalues"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktMostShow.d"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shared/Alias.swift":
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Alias.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Alias.swiftdeps"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Alias.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Alias.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Alias.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shows/TraktAnticipatedShow.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktAnticipatedShow.swiftdeps"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktAnticipatedShow.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktAnticipatedShow.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktAnticipatedShow.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktAnticipatedShow.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shared/RatingDistribution.swift":
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/RatingDistribution.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/RatingDistribution.swiftconstvalues"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/RatingDistribution.swiftdeps"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/RatingDistribution.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/RatingDistribution.o"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shows/TraktEpisodeTranslation.swift":
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisodeTranslation.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisodeTranslation.d"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisodeTranslation.swiftconstvalues"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisodeTranslation.dia"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisodeTranslation.swiftdeps"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shared/Update.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Update.swiftdeps"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Update.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Update.swiftconstvalues"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Update.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Update.d"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shows/ShowCollectionProgress.swift":
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ShowCollectionProgress.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ShowCollectionProgress.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ShowCollectionProgress.d"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ShowCollectionProgress.swiftconstvalues"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ShowCollectionProgress.swiftdeps"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Shows/TraktEpisode.swift":
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisode.swiftconstvalues"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisode.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisode.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisode.swiftdeps"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktEpisode.dia"

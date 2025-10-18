@@ -1,0 +1,48 @@
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Calendar/CalendarMovie.swift":
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarMovie.swiftconstvalues"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarMovie.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarMovie.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarMovie.o"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarMovie.swiftdeps"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/BodyPost.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/BodyPost.swiftdeps"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/BodyPost.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/BodyPost.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/BodyPost.d"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/BodyPost.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/DateParser.swift":
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DateParser.swiftconstvalues"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DateParser.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DateParser.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DateParser.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DateParser.swiftdeps"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/MLKeychain.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/MLKeychain.swiftdeps"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/MLKeychain.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/MLKeychain.o"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/MLKeychain.swiftconstvalues"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/MLKeychain.dia"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Calendar/CalendarShow.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarShow.swiftdeps"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarShow.swiftconstvalues"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarShow.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarShow.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CalendarShow.dia"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Authentication/DeviceCode.swift":
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DeviceCode.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DeviceCode.swiftconstvalues"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DeviceCode.swiftdeps"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DeviceCode.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/DeviceCode.d"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Extensions.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Extensions.swiftdeps"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Extensions.dia"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Extensions.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Extensions.d"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Extensions.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Authentication/AuthenticationInfo.swift":
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/AuthenticationInfo.o"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/AuthenticationInfo.swiftdeps"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/AuthenticationInfo.swiftconstvalues"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/AuthenticationInfo.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/AuthenticationInfo.d"

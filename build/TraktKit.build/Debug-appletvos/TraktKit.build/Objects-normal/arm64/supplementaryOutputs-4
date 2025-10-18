@@ -1,0 +1,48 @@
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Movies/TraktTrendingMovie.swift":
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktTrendingMovie.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktTrendingMovie.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktTrendingMovie.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktTrendingMovie.swiftdeps"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktTrendingMovie.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/People/Person.swift":
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Person.swiftconstvalues"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Person.dia"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Person.o"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Person.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Person.swiftdeps"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Pagination.swift":
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Pagination.o"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Pagination.dia"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Pagination.swiftdeps"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Pagination.swiftconstvalues"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/Pagination.d"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Scrobbble/ScrobbleResult.swift":
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ScrobbleResult.dia"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ScrobbleResult.o"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ScrobbleResult.swiftdeps"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ScrobbleResult.d"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/ScrobbleResult.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/People/TraktCrewMember.swift":
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCrewMember.dia"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCrewMember.o"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCrewMember.swiftdeps"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCrewMember.swiftconstvalues"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCrewMember.d"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/People/TraktCastMember.swift":
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCastMember.swiftconstvalues"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCastMember.o"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCastMember.swiftdeps"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCastMember.d"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktCastMember.dia"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/Movies/TraktWatchedMovie.swift":
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktWatchedMovie.swiftdeps"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktWatchedMovie.dia"
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktWatchedMovie.d"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktWatchedMovie.o"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/TraktWatchedMovie.swiftconstvalues"
+"/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/Common/Models/People/CastAndCrew.swift":
+  dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CastAndCrew.d"
+  swift-dependencies: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CastAndCrew.swiftdeps"
+  diagnostics: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CastAndCrew.dia"
+  const-values: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CastAndCrew.swiftconstvalues"
+  object: "/Users/gaozhangmin/XbyVideoHub_bak/TraktKit/build/TraktKit.build/Debug-appletvos/TraktKit.build/Objects-normal/arm64/CastAndCrew.o"

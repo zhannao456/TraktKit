@@ -1,0 +1,4 @@
+module TraktKit {
+header "TraktKit-Swift.h"
+export *
+}
