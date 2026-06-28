@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -149,12 +149,12 @@ class UserTests: XCTestCase {
 
     // MARK: - Add hidden item
 
-    func test_add_hidden_item() {
+    func test_add_hidden_item() throws {
         session.nextData = jsonData(named: "test_add_hidden_item")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add hidden item")
-        try! traktManager.hide(from: .Calendar) { result in
+        try traktManager.hide(from: .Calendar) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.added.movies, 1)
                 XCTAssertEqual(result.added.shows, 2)
@@ -175,12 +175,12 @@ class UserTests: XCTestCase {
 
     // MARK: - Remove hidden item
 
-    func test_post_remove_hidden_items() {
+    func test_post_remove_hidden_items() throws {
         session.nextData = jsonData(named: "test_post_remove_hidden_items")
         session.nextStatusCode = StatusCodes.Success
 
         let expectation = XCTestExpectation(description: "Remove hidden items")
-        try! traktManager.unhide(from: .Calendar) { result in
+        try traktManager.unhide(from: .Calendar) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.deleted.movies, 1)
                 XCTAssertEqual(result.deleted.shows, 2)
@@ -427,7 +427,7 @@ class UserTests: XCTestCase {
         }
     }
 
-    func test_post_custom_list() {
+    func test_post_custom_list() throws {
         session.nextData = jsonData(named: "test_post_custom_list")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
@@ -436,7 +436,7 @@ class UserTests: XCTestCase {
         let listName = "Star Wars in machete order"
         let listDescription =
             "Next time you want to introduce someone to Star Wars for the first time, watch the films with them in this order: IV, V, II, III, VI."
-        try! traktManager.createCustomList(listName: "listName", listDescription: listDescription) { result in
+        try traktManager.createCustomList(listName: "listName", listDescription: listDescription) { result in
             if case let .success(newList) = result {
                 XCTAssertEqual(newList.name, listName)
                 XCTAssertEqual(newList.description, listDescription)
@@ -481,11 +481,11 @@ class UserTests: XCTestCase {
         }
     }
 
-    func test_update_custom_list() {
+    func test_update_custom_list() throws {
         session.nextData = jsonData(named: "test_update_custom_list")
 
         let expectation = XCTestExpectation(description: "User update custom list")
-        try! traktManager.updateCustomList(
+        try traktManager.updateCustomList(
             listID: "star-wars-in-machete-order",
             listName: "Star Wars in NEW machete order",
             privacy: "private",
@@ -604,12 +604,12 @@ class UserTests: XCTestCase {
 
     // MARK: - Add list items
 
-    func test_add_item_to_custom_list() {
+    func test_add_item_to_custom_list() throws {
         session.nextData = jsonData(named: "test_add_item_to_custom_list")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add item to custom list")
-        try! traktManager
+        try traktManager
             .addItemToCustomList(username: "sean", listID: "star-wars-in-machete-order", movies: [], shows: [], episodes: []) { result in
                 if case let .success(response) = result {
                     XCTAssertEqual(response.added.seasons, 1)
@@ -642,12 +642,12 @@ class UserTests: XCTestCase {
 
     // MARK: - Remove list items
 
-    func test_remove_item_from_custom_list() {
+    func test_remove_item_from_custom_list() throws {
         session.nextData = jsonData(named: "test_remove_item_from_custom_list")
         session.nextStatusCode = StatusCodes.Success
 
         let expectation = XCTestExpectation(description: "Remove item to custom list")
-        try! traktManager.removeItemFromCustomList(
+        try traktManager.removeItemFromCustomList(
             username: "sean",
             listID: "star-wars-in-machete-order",
             movies: [],

@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import TraktKit
@@ -15,7 +15,7 @@ final class QRCodeViewController: UIViewController {
     private let codeLabel: UILabel = UILabel()
     private let qrImageView: UIImageView = UIImageView()
 
-    public func set(_ data: DeviceCode) {
+    func set(_ data: DeviceCode) {
         self.codeLabel.text = data.user_code
         self.qrImageView.image = data.getQRCode()
         self.data = data

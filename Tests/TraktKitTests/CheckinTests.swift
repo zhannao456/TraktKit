@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -22,13 +22,13 @@ class CheckinTests: XCTestCase {
         session.nextError = nil
     }
 
-    func test_checkin_movie() {
+    func test_checkin_movie() throws {
         session.nextData = jsonData(named: "test_checkin_movie")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Checkin a movie")
         let checkin = TraktCheckinBody(movie: SyncId(trakt: 12345))
-        try! traktManager.checkIn(checkin) { result in
+        try traktManager.checkIn(checkin) { result in
             if case let .success(checkin) = result {
                 XCTAssertEqual(checkin.id, 3_373_536_619)
                 XCTAssertNotNil(checkin.movie)
@@ -46,13 +46,13 @@ class CheckinTests: XCTestCase {
         }
     }
 
-    func test_checkin_episode() {
+    func test_checkin_episode() throws {
         session.nextData = jsonData(named: "test_checkin_episode")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Checkin a episode")
         let checkin = TraktCheckinBody(episode: SyncId(trakt: 12345))
-        try! traktManager.checkIn(checkin) { result in
+        try traktManager.checkIn(checkin) { result in
             if case let .success(checkin) = result {
                 XCTAssertEqual(checkin.id, 3_373_536_620)
                 XCTAssertNotNil(checkin.episode)
@@ -71,13 +71,13 @@ class CheckinTests: XCTestCase {
         }
     }
 
-    func test_already_checked_in() {
+    func test_already_checked_in() throws {
         session.nextData = jsonData(named: "test_already_checked_in")
         session.nextStatusCode = StatusCodes.Conflict
 
         let expectation = XCTestExpectation(description: "Checkin an existing item")
         let checkin = TraktCheckinBody(episode: SyncId(trakt: 12345))
-        try! traktManager.checkIn(checkin) { result in
+        try traktManager.checkIn(checkin) { result in
             if case let .checkedIn(expiration) = result {
                 XCTAssertEqual(expiration.dateString(withFormat: "YYYY-MM-dd"), "2014-10-15")
                 expectation.fulfill()

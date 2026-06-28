@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -143,12 +143,12 @@ class SyncTests: XCTestCase {
 
     // MARK: - Add to Collection
 
-    func test_add_items_to_collection() {
+    func test_add_items_to_collection() throws {
         session.nextData = jsonData(named: "test_add_items_to_collection")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add items to collection")
-        try! traktManager.addToCollection(movies: [], shows: [], episodes: []) { result in
+        try traktManager.addToCollection(movies: [], shows: [], episodes: []) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.added.movies, 1)
                 XCTAssertEqual(result.added.episodes, 12)
@@ -168,11 +168,11 @@ class SyncTests: XCTestCase {
 
     // MARK: - Remove from Collection
 
-    func test_remove_items_from_collection() {
+    func test_remove_items_from_collection() throws {
         session.nextData = jsonData(named: "test_remove_items_from_collection")
 
         let expectation = XCTestExpectation(description: "Remove items from collection")
-        try! traktManager.removeFromCollection(movies: [], shows: [], episodes: []) { result in
+        try traktManager.removeFromCollection(movies: [], shows: [], episodes: []) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.deleted.movies, 1)
                 XCTAssertEqual(result.deleted.episodes, 12)
@@ -290,12 +290,12 @@ class SyncTests: XCTestCase {
 
     // MARK: - Add to History
 
-    func test_add_items_to_watched_history() {
+    func test_add_items_to_watched_history() throws {
         session.nextData = jsonData(named: "test_add_items_to_watched_history")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add items to history")
-        try! traktManager.addToHistory(movies: [], shows: [], episodes: []) { result in
+        try traktManager.addToHistory(movies: [], shows: [], episodes: []) { result in
             switch result {
             case let .success(ids):
                 XCTAssertEqual(ids.added.movies, 2)
@@ -318,11 +318,11 @@ class SyncTests: XCTestCase {
 
     // MARK: - Remove from History
 
-    func test_remove_items_from_history() {
+    func test_remove_items_from_history() throws {
         session.nextData = jsonData(named: "test_remove_items_from_history")
 
         let expectation = XCTestExpectation(description: "Remove items from history")
-        try! traktManager.removeFromHistory(movies: [], shows: [], episodes: []) { result in
+        try traktManager.removeFromHistory(movies: [], shows: [], episodes: []) { result in
             switch result {
             case let .success(ids):
                 XCTAssertEqual(ids.deleted.movies, 2)
@@ -368,12 +368,12 @@ class SyncTests: XCTestCase {
 
     // MARK: - Add Ratings
 
-    func test_add_new_ratings() {
+    func test_add_new_ratings() throws {
         session.nextData = jsonData(named: "test_add_new_ratings")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add rating")
-        try! traktManager.addRatings(movies: [RatingId(trakt: 12345, rating: 10, ratedAt: Date())]) { result in
+        try traktManager.addRatings(movies: [RatingId(trakt: 12345, rating: 10, ratedAt: Date())]) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.added.movies, 1)
                 XCTAssertEqual(result.added.shows, 1)
@@ -396,11 +396,11 @@ class SyncTests: XCTestCase {
 
     // MARK: - Remove Ratings
 
-    func test_remove_ratings() {
+    func test_remove_ratings() throws {
         session.nextData = jsonData(named: "test_remove_ratings")
 
         let expectation = XCTestExpectation(description: "Remove rating")
-        try! traktManager.removeRatings(movies: [], shows: [], episodes: []) { result in
+        try traktManager.removeRatings(movies: [], shows: [], episodes: []) { result in
             if case let .success(result) = result {
                 XCTAssertEqual(result.deleted.movies, 1)
                 XCTAssertEqual(result.deleted.shows, 1)
@@ -445,12 +445,12 @@ class SyncTests: XCTestCase {
 
     // MARK: - Add to Watchlist
 
-    func test_add_items_to_watchlist() {
+    func test_add_items_to_watchlist() throws {
         session.nextData = jsonData(named: "test_add_items_to_watchlist")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Add items to watchlist")
-        try! traktManager.addToWatchlist(movies: [], shows: [], episodes: []) { result in
+        try traktManager.addToWatchlist(movies: [], shows: [], episodes: []) { result in
             if case .success = result {
                 expectation.fulfill()
             }
@@ -468,11 +468,11 @@ class SyncTests: XCTestCase {
 
     // MARK: - Remove from Watchlist
 
-    func test_remove_items_from_watchlist() {
+    func test_remove_items_from_watchlist() throws {
         session.nextData = jsonData(named: "test_remove_items_from_watchlist")
 
         let expectation = XCTestExpectation(description: "Remove items from watchlist")
-        try! traktManager.removeFromWatchlist(movies: [], shows: [], episodes: []) { result in
+        try traktManager.removeFromWatchlist(movies: [], shows: [], episodes: []) { result in
             if case .success = result {
                 expectation.fulfill()
             }

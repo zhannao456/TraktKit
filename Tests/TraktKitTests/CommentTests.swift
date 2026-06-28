@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -24,12 +24,12 @@ class CommentTests: XCTestCase {
 
     // MARK: - Comments
 
-    func test_post_a_comment() {
+    func test_post_a_comment() throws {
         session.nextData = jsonData(named: "test_post_a_comment")
         session.nextStatusCode = StatusCodes.SuccessNewResourceCreated
 
         let expectation = XCTestExpectation(description: "Post a comment")
-        try! traktManager.postComment(movie: SyncId(trakt: 12345), comment: "Oh, I wasn't really listening.", isSpoiler: false) { result in
+        try traktManager.postComment(movie: SyncId(trakt: 12345), comment: "Oh, I wasn't really listening.", isSpoiler: false) { result in
             if case .success = result {
                 expectation.fulfill()
             }
@@ -71,14 +71,14 @@ class CommentTests: XCTestCase {
         }
     }
 
-    func test_update_a_comment() {
+    func test_update_a_comment() throws {
         session.nextData = jsonData(named: "test_update_a_comment")
 
         let newComment =
             "Agreed, this show is awesome. AMC in general has awesome shows and I can't wait to see what they come up with next."
 
         let expectation = XCTestExpectation(description: "Update a comment")
-        try! traktManager.updateComment(commentID: "417", newComment: newComment) { result in
+        try traktManager.updateComment(commentID: "417", newComment: newComment) { result in
             if case let .success(comment) = result {
                 XCTAssertEqual(comment.comment, newComment)
                 expectation.fulfill()
@@ -138,13 +138,13 @@ class CommentTests: XCTestCase {
         }
     }
 
-    func test_post_reply_for_comment() {
+    func test_post_reply_for_comment() throws {
         session.nextData = jsonData(named: "test_post_reply_for_comment")
 
         let reply = "Couldn't agree more with your review!"
 
         let expectation = XCTestExpectation(description: "Get replies for comment")
-        try! traktManager.postReply(commentID: "417", comment: reply) { result in
+        try traktManager.postReply(commentID: "417", comment: reply) { result in
             if case let .success(postedReply) = result {
                 XCTAssertEqual(postedReply.comment, reply)
                 expectation.fulfill()

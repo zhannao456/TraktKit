@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -205,7 +205,7 @@ public extension TraktManager {
                     DispatchQueue.main.asyncAfter(deadline: .now() + retryInterval) {
                         retry()
                     }
-                    /// To ensure completionHandler isn't called when retrying.
+                    // To ensure completionHandler isn't called when retrying.
                     throw TraktKitError.handlingRetry
                 } else {
                     throw TraktError.rateLimitExceeded(httpResponse)
@@ -226,8 +226,7 @@ public extension TraktManager {
         let (data, _) = try await session.data(for: request)
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .custom(customDateDecodingStrategy)
-        let object = try decoder.decode(T.self, from: data)
-        return object
+        return try decoder.decode(T.self, from: data)
     }
 
     /// Data
@@ -346,7 +345,7 @@ public extension TraktManager {
         return datatask
     }
 
-    // Generic array of Trakt objects
+    /// Generic array of Trakt objects
     internal func performRequest<T>(
         request: URLRequest,
         completion: @escaping ((_ result: ObjectResultType<T>) -> Void)
@@ -367,8 +366,7 @@ public extension TraktManager {
             }
         }
 
-        let dataTask = performRequest(request: request, completion: aCompletion)
-        return dataTask
+        return performRequest(request: request, completion: aCompletion)
     }
 
     /// Array of TraktProtocol objects
@@ -481,7 +479,7 @@ public extension TraktManager {
         return dataTask
     }
 
-    // Watching
+    /// Watching
     internal func performRequest(request: URLRequest, completion: @escaping WatchingCompletion) -> URLSessionDataTaskProtocol? {
         let dataTask = session._dataTask(with: request) { [weak self] data, response, error in
             guard let self = self else { return }

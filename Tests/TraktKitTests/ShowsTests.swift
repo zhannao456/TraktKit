@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -216,12 +216,12 @@ class ShowsTests: XCTestCase {
 
     // MARK: - Updates
 
-    func test_get_updated_shows() {
+    func test_get_updated_shows() throws {
         session.nextData = jsonData(named: "test_get_updated_shows")
 
         let expectation = XCTestExpectation(description: "Get updated shows")
-        traktManager
-            .getUpdatedShows(startDate: try! Date.dateFromString("2014-09-22"), pagination: Pagination(page: 1, limit: 10)) { result in
+        try traktManager
+            .getUpdatedShows(startDate: Date.dateFromString("2014-09-22"), pagination: Pagination(page: 1, limit: 10)) { result in
                 if case let .success(shows, _, _) = result {
                     XCTAssertEqual(shows.count, 2)
                     expectation.fulfill()
@@ -354,7 +354,7 @@ class ShowsTests: XCTestCase {
         XCTAssertEqual(show.status, "returning series")
         XCTAssertEqual(show.language, "en")
         XCTAssertEqual(show.availableTranslations?.count, 18)
-        XCTAssertEqual(show.genres!, ["drama", "fantasy"])
+        XCTAssertEqual(show.genres, ["drama", "fantasy"])
         XCTAssertEqual(show.airedEpisodes, 50)
     }
 

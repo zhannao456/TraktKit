@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 import Foundation
@@ -45,7 +45,7 @@ public extension TraktManager {
          */
         case ratings(ratings: (lower: NSNumber, upper: NSNumber))
 
-        // FilterType
+        /// FilterType
         public func value() -> (key: String, value: String) {
             switch self {
             case let .year(year):
@@ -70,7 +70,7 @@ public extension TraktManager {
          */
         case certifications(certifications: [String])
 
-        // FilterType
+        /// FilterType
         public func value() -> (key: String, value: String) {
             switch self {
             case let .certifications(certifications):
@@ -93,7 +93,7 @@ public extension TraktManager {
          */
         case status(status: [String])
 
-        // FilterType
+        /// FilterType
         public func value() -> (key: String, value: String) {
             switch self {
             case let .certifications(certifications):

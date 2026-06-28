@@ -3,7 +3,7 @@
 // License, v2.0. If a copy of the MPL was not distributed with this
 // file, you can obtain one at https://mozilla.org/MPL/2.0/.
 //
-// Copyright (c) 2025 Jellyfin & Jellyfin Contributors
+// Copyright (c) 2026 Jellyfin & Jellyfin Contributors
 //
 
 @testable import TraktKit
@@ -11,8 +11,8 @@ import XCTest
 
 class AuthenticationInfoTests: XCTestCase {
 
-    func testParsingAuthenticationInfo() {
-        let authenticationInfo = decode("AuthenticationInfo", to: AuthenticationInfo.self)!
+    func testParsingAuthenticationInfo() throws {
+        let authenticationInfo = try XCTUnwrap(decode("AuthenticationInfo", to: AuthenticationInfo.self))
         XCTAssertEqual(authenticationInfo.accessToken, "dbaf9757982a9e738f05d249b7b5b4a266b3a139049317c4909f2f263572c781")
         XCTAssertEqual(authenticationInfo.tokenType, "bearer")
         XCTAssertEqual(authenticationInfo.expiresIn, 7200)
